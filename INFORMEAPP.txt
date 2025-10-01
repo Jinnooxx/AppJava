@@ -1,0 +1,31 @@
+INFORME BREVE DE LA APP
+
+
+cómo aplicaste el encapsulamiento en tu solución?
+
+Apliqué encapsulamiento declarando los atributos de cada clase como private (nombre, codigo, creditos, materias, etc.).
+De esta manera, no se accede directamente a las variables desde fuera de la clase, sino que se usan métodos 
+públicos getters y setters (getNombre(), setCodigo(), etc.).
+Esto asegura que los datos estén protegidos y solo se modifiquen de forma controlada.
+
+
+cómo implementaste las relaciones entre clases?
+
+La clase Estudiante tiene una relación de composición con Materia, ya que cada estudiante 
+posee una lista (ArrayList<Materia>) de materias cursadas.
+La clase Carrera también tiene una relación de agregación con Estudiante, porque una 
+carrera contiene un conjunto de estudiantes (ArrayList<Estudiante>).
+Estas relaciones se implementaron con atributos de tipo ArrayList y métodos 
+para agregar, listar o buscar objetos.
+
+
+
+Qué validaciones agregaste en los métodos setter?
+
+En Materia:
+En agregarNota(double nota) se valida que la nota esté entre 0 y 10.
+En setCreditos(int creditos) se podría validar que el número no sea negativo.
+En Estudiante:
+En setNombre(String nombre) se puede validar que no sea null ni una cadena vacía.
+En Carrera:
+En setNombre(String nombre) la validación también evita valores vacíos.
